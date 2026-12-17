@@ -1,0 +1,1 @@
+# eeg-emg-foundation-challenge-2026
