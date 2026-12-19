@@ -9,16 +9,16 @@
 #
 
 ### Submission Models
-* [01 V1 — Multiview Plus.zip](https://drive.google.com/file/d/122H80Zn8SkxpgeJVeWdzWx21QR-hqU6Z/view?usp=sharing)
-* [02 C1 — Sinc 3seed.zip](https://drive.google.com/file/d/1a3uebp6SmUytZ1xVN7mI0LZEo1BqT5Fw/view?usp=sharing)
-* [03 C2 — 공간 필터 + MIRep.zip](https://drive.google.com/file/d/1ZBiv-sd80cz-z5Kspvx_rTE4fxzplAqE/view?usp=sharing)
-* [04 V2 — Learned SPD.zip](
-* [05 V3 — Stable Filter Bank.zip](https://drive.google.com/file/d/1RNvItOAjCxsKcUAABNxRK3VzQu_94_1q/view?usp=sharing)
-* [06 V4 — Pair-Ratio.zip](
-* [07 V5 — Compact · MiniRocket.zip](
-* [08 V6 — Multitaper.zip](
-* [09 V7 — Margin Calibration.zip](https://drive.google.com/file/d/1r6Vdj22slpgNST-6WyYn69nzmjFLSgNg/view?usp=sharing)
-* [10 V8 — FiniteWarm.zip](
+* [01 V1 — Multiview Plus.zip 662MB](https://drive.google.com/file/d/122H80Zn8SkxpgeJVeWdzWx21QR-hqU6Z/view?usp=sharing)
+* [02 C1 — Sinc 3seed.zip 663MB](https://drive.google.com/file/d/1a3uebp6SmUytZ1xVN7mI0LZEo1BqT5Fw/view?usp=sharing)
+* [03 C2 — 공간 필터 + MIRep.zip 533MB](https://drive.google.com/file/d/1ZBiv-sd80cz-z5Kspvx_rTE4fxzplAqE/view?usp=sharing)
+* [04 V2 — Learned SPD.zip 238MB](
+* [05 V3 — Stable Filter Bank.zip 387MB](https://drive.google.com/file/d/1RNvItOAjCxsKcUAABNxRK3VzQu_94_1q/view?usp=sharing)
+* [06 V4 — Pair-Ratio.zip 265MB](
+* [07 V5 — Compact · MiniRocket.zip 497MB](
+* [08 V6 — Multitaper.zip 520MB](
+* [09 V7 — Margin Calibration.zip 497MB](https://drive.google.com/file/d/1r6Vdj22slpgNST-6WyYn69nzmjFLSgNg/view?usp=sharing)
+* [10 V8 — FiniteWarm.zip 534MB](
 
 ### Dataset
 * [PROTEUS BCI Bordeaux (nm000290, v1.0.0)](https://nemar.org/dataset/nm000290)
