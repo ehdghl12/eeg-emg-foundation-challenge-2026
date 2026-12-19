@@ -4,7 +4,7 @@
 </p>
 
 ### RESULT *[Track 2 (BCI decoding)](https://neural-interfaces26.github.io/index.html)*
-`40th` · `Balanced accuracy cell mean 0.81`
+`40th` · `top-13%` · `Balanced accuracy cell mean 0.81`
 
 #
 
