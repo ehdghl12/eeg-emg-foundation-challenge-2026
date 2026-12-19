@@ -3,14 +3,24 @@
   <img src="assets/Certificate.png" width="2000">
 </p>
 
-
-
 ### RESULT *[Track 2 (BCI decoding)](https://neural-interfaces26.github.io/index.html)*
 `40th` · `Balanced accuracy cell mean 0.81`
 
-
 #
 
+### Submission Models
+* [01 V1 — Multiview Plus.zip](https://drive.google.com/file/d/122H80Zn8SkxpgeJVeWdzWx21QR-hqU6Z/view?usp=sharing)
+* [02 C1 — Sinc 3seed.zip](
+* [03 C2 — 공간 필터 + MIRep.zip](
+* [04 V2 — Learned SPD.zip](
+* [05 V3 — Stable Filter Bank.zip](https://drive.google.com/file/d/1RNvItOAjCxsKcUAABNxRK3VzQu_94_1q/view?usp=sharing)
+* [06 V4 — Pair-Ratio.zip](
+* [07 V5 — Compact · MiniRocket.zip](
+* [08 V6 — Multitaper.zip](
+* [09 V7 — Margin Calibration.zip](
+* [10 V8 — FiniteWarm.zip](
+
+#
 
 ### MICCAI Project
 * Weekly Report - 실험 나열(정리), 결과 정리
