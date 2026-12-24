@@ -37,4 +37,5 @@ Track 2 is a three-class BCI challenge. Given a 4-second EEG window recorded acr
 #
 
 ### MICCAI Project
+* [Scherer 2015 (nm000144)](https://nemar.org/dataset/nm000144?v=v1.0.2)
 * 
