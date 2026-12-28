@@ -9,7 +9,7 @@ Track 2 is a three-class BCI challenge. Given a 4-second EEG window recorded acr
 - SUB — Mental Subtraction
 - WORD — Word Generation
 
-`Chance = 0.333`
+Chance = 0.333
 
 # 
 
