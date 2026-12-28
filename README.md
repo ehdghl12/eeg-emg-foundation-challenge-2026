@@ -31,8 +31,11 @@ Chance = 0.333
 * [10 V8 — FiniteWarm.zip 534MB](https://drive.google.com/file/d/1U2IRuoiaPTxqpHpHT6WXOqHdzEfzMQs4/view?usp=sharing)
 
 ### Dataset
-* [PROTEUS BCI Bordeaux (nm000290, v1.0.0)](https://nemar.org/dataset/nm000290)
-* *PROTEUS BCI Bordeaux evaluation set*
+* [PROTEUS BCI Bordeaux (nm000290, v1.0.0)](https://nemar.org/dataset/nm000290)<br>
+`10 Subject` `41 Ch` `500 Hz`
+
+* PROTEUS BCI Bordeaux evaluation set<br>
+`External Reuse License Undisclosed`
 
 #
 
